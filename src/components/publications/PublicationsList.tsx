@@ -231,7 +231,31 @@ export default function PublicationsList({ config, publications, embedded = fals
                                         ))}
                                     </p>
                                     <p className="text-sm font-medium text-neutral-800 dark:text-neutral-600 mb-3">
-                                        {pub.journal || pub.conference} {pub.year}
+                                        {pub.journal?.startsWith("arXiv:") ? (
+
+                                            <a
+
+                                                href={`https://arxiv.org/abs/${pub.journal.replace("arXiv:", "").trim()}`}
+
+                                                target="_blank"
+
+                                                rel="noopener noreferrer"
+
+                                                className="text-accent hover:underline"
+
+                                            >
+
+                                                {pub.journal}
+
+                                            </a>
+
+                                        ) : (
+
+                                            pub.journal || pub.conference
+
+                                        )}
+
+                                        {" · "}{pub.year}
                                     </p>
 
                                     {pub.description && (

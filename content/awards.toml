@@ -1,27 +1,33 @@
 type = "card"
-title = "Awards"
+title = "Honors & Awards"
 description = "Honors and awards I have received."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2025"
-content = "Description of the award."
+title = "Beiyang Chunhui Scholarship"
+subtitle = "Tianjin University"
+date = "Mar. 2024"
+content = "Merit-based scholarship (RMB 8,000)."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2024"
-content = "Description of the award."
+title = "Merit Student Award"
+subtitle = "Tianjin University"
+date = "Dec. 2023"
+content = ""
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2023"
-content = "Description of the award."
+title = "Second-Class Scholarship"
+subtitle = "Tianjin University"
+date = "Dec. 2022"
+content = ""
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2022"
-content = "Description of the award."
+title = "8th National Undergraduate Physical Experiment Contest"
+subtitle = "Second Prize · National Competition, China"
+date = "Nov. 2022"
+content = ""
+
+[[items]]
+title = "33rd National Adolescents Science and Technology Competition"
+subtitle = "Second Prize · National Competition, China"
+date = "Mar. 2018"
+content = ""

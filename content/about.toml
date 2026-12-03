@@ -3,13 +3,14 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Computational Physics",
-  "Mathematical Principles",
-  "Proof of Theorems"
+  "Theoretical Condensed Matter Physics",
+  "Quantum Many-Body Physics",
+  "Topological Phases of Matter",
+  "Light-Matter Interactions and Quantum Dynamics"
 ]
 
 [[sections]]
-id = "about"
+id = "about me"
 type = "markdown"
 source = "bio.md"
 title = "About"
@@ -17,7 +18,7 @@ title = "About"
 [[sections]]
 id = "featured_publications"
 type = "publications"
-title = "Selected Publications"
+title = "Selected Research"
 filter = "selected"
 limit = 5
 
