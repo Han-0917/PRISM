@@ -1,27 +1,33 @@
 type = "card"
-title = "奖项"
-description = "我获得的荣誉与奖项。"
+title = "荣誉与奖项"
+description = "个人荣誉、奖学金及学科竞赛获奖经历。"
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2025"
-content = "奖项说明。"
+title = "北洋春晖奖学金"
+subtitle = "天津大学"
+date = "2024.03"
+content = "奖学金金额：8,000 元人民币。"
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2024"
-content = "奖项说明。"
+title = "三好学生"
+subtitle = "天津大学"
+date = "2023.12"
+content = ""
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2023"
-content = "奖项说明。"
+title = "二等奖学金"
+subtitle = "天津大学"
+date = "2022.12"
+content = ""
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2022"
-content = "奖项说明。"
+title = "第八届全国大学生物理实验竞赛二等奖"
+subtitle = "国家级学科竞赛"
+date = "2022.11"
+content = ""
+
+[[items]]
+title = "第三十三届全国青少年科技创新大赛二等奖"
+subtitle = "国家级科技创新竞赛"
+date = "2018.03"
+content = ""

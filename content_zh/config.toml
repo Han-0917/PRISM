@@ -1,18 +1,19 @@
 [site]
-title = "刘嘉乐"
-description = "某某大学博士生个人主页。"
-last_updated = "2025年11月18日"
+title = "Han Zhao"
+description = "理论物理研究者个人学术主页，主要研究方向为凝聚态物理与量子多体物理。"
+last_updated = "2026年12月3日"
 
 [author]
-name = "刘嘉乐"
-title = "博士生"
-institution = "某某大学"
+name = "Han Zhao"
+title = "物理学硕士研究生 | PhD Track"
+institution = "巴黎高等师范学院（ENS-PSL）"
 
 [social]
-location = "城市，国家"
+location = "法国，巴黎"
 location_details = [
-  "理科楼 123 室，",
-  "大学路，城市，国家"
+  "理论物理中心（CPHT）",
+  "巴黎综合理工学院（École Polytechnique）",
+  "Palaiseau, France"
 ]
 
 [[navigation]]
@@ -22,31 +23,19 @@ target = "about"
 href = "/"
 
 [[navigation]]
-title = "论文"
+title = "学术论文"
 type = "page"
 target = "publications"
 href = "/publications"
 
 [[navigation]]
-title = "教学"
-type = "page"
-target = "teaching"
-href = "/teaching"
-
-[[navigation]]
-title = "奖项"
+title = "荣誉与奖项"
 type = "page"
 target = "awards"
 href = "/awards"
 
 [[navigation]]
-title = "服务"
-type = "page"
-target = "services"
-href = "/services"
-
-[[navigation]]
-title = "简历"
+title = "个人简历"
 type = "page"
 target = "cv"
 href = "/cv"
